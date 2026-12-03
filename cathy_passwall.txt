@@ -2,6 +2,7 @@ domain:10.fast.hidns.vip
 domain:168.sryze.cc
 domain:2.fast.hidns.vip
 domain:8.fast.hidns.vip
+domain:api.filegarden.com
 domain:bharat.indianservers.st
 domain:bp-live4kkeyyc.bestv.cn
 domain:bp-livewxtytx.bestv.cn
