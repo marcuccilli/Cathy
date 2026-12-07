@@ -50,6 +50,8 @@ domain:primestreams.tv
 domain:public.accessibility.transcribes
 domain:qitv.fengshows.cn
 domain:rally-tv-live.akamaized.net
+domain:restless-pine-87c5.maltocerko.workers.dev
+domain:restless-pine-87c5.xzycs.workers.dev
 domain:ro00t.cbilant.com
 domain:rthktv31-live.akamaized.net
 domain:rthktv32-live.akamaized.net
@@ -175,6 +177,7 @@ domain:www.caonizuzong.cc.cd
 79.127.248.86/32
 84.17.44.166/32
 88.210.39.35/32
+88.24.158.226/32
 89.187.177.159/32
 89.187.178.117/32
 89.187.178.119/32

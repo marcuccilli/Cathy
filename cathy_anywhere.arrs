@@ -52,6 +52,8 @@ name = Cathy 源
 2, public.accessibility.transcribes
 2, qitv.fengshows.cn
 2, rally-tv-live.akamaized.net
+2, restless-pine-87c5.maltocerko.workers.dev
+2, restless-pine-87c5.xzycs.workers.dev
 2, ro00t.cbilant.com
 2, rthktv31-live.akamaized.net
 2, rthktv32-live.akamaized.net
@@ -177,6 +179,7 @@ name = Cathy 源
 0, 79.127.248.86/32
 0, 84.17.44.166/32
 0, 88.210.39.35/32
+0, 88.24.158.226/32
 0, 89.187.177.159/32
 0, 89.187.178.117/32
 0, 89.187.178.119/32

@@ -50,6 +50,8 @@ DOMAIN-SUFFIX,primestreams.tv
 DOMAIN-SUFFIX,public.accessibility.transcribes
 DOMAIN-SUFFIX,qitv.fengshows.cn
 DOMAIN-SUFFIX,rally-tv-live.akamaized.net
+DOMAIN-SUFFIX,restless-pine-87c5.maltocerko.workers.dev
+DOMAIN-SUFFIX,restless-pine-87c5.xzycs.workers.dev
 DOMAIN-SUFFIX,ro00t.cbilant.com
 DOMAIN-SUFFIX,rthktv31-live.akamaized.net
 DOMAIN-SUFFIX,rthktv32-live.akamaized.net
@@ -175,6 +177,7 @@ IP-CIDR,79.127.223.35/32
 IP-CIDR,79.127.248.86/32
 IP-CIDR,84.17.44.166/32
 IP-CIDR,88.210.39.35/32
+IP-CIDR,88.24.158.226/32
 IP-CIDR,89.187.177.159/32
 IP-CIDR,89.187.178.117/32
 IP-CIDR,89.187.178.119/32
