@@ -35,10 +35,15 @@ DOMAIN-SUFFIX,francais-liveali.cgtn.com
 DOMAIN-SUFFIX,hoytv-live-stream.hoy.tv
 DOMAIN-SUFFIX,infinitetv.xyz
 DOMAIN-SUFFIX,init.avif
+DOMAIN-SUFFIX,iovliveplay.radio.cn
 DOMAIN-SUFFIX,iptv.yang-1989.xyz
+DOMAIN-SUFFIX,jcslive2.radio.cn
 DOMAIN-SUFFIX,lidqvlau.lunexas.top
 DOMAIN-SUFFIX,line.dndnscloud.ru
 DOMAIN-SUFFIX,live5.tdm.com.mo
+DOMAIN-SUFFIX,livenew.lyg1.com
+DOMAIN-SUFFIX,ls-hw-ot.qtfm.cn
+DOMAIN-SUFFIX,ls.qingting.fm
 DOMAIN-SUFFIX,m001.3691065.site
 DOMAIN-SUFFIX,migu.yang-1989.xyz
 DOMAIN-SUFFIX,nba.3691065.site
@@ -54,6 +59,7 @@ DOMAIN-SUFFIX,play-sh-qudao.quklive
 DOMAIN-SUFFIX,play-sh-qudao.quklive.com
 DOMAIN-SUFFIX,play-sh13.quklive
 DOMAIN-SUFFIX,play-sh13.quklive.com
+DOMAIN-SUFFIX,play.a.l.kaolafm.net
 DOMAIN-SUFFIX,ppv.1688848.xyz
 DOMAIN-SUFFIX,primestreams.tv
 DOMAIN-SUFFIX,public.accessibility.transcribes
@@ -77,6 +83,10 @@ DOMAIN-SUFFIX,tv-cdn-tx.bestv.cn
 DOMAIN-SUFFIX,vishnu.indianservers.st
 DOMAIN-SUFFIX,volc-stream.kksmg.com
 DOMAIN-SUFFIX,www.caonizuzong.cc.cd
+DOMAIN-SUFFIX,ytcast.radio.cn
+DOMAIN-SUFFIX,ytcast2.radio.cn
+DOMAIN-SUFFIX,ytlive.radio.cn
+DOMAIN-SUFFIX,ytrecordtest.radio.cn
 IP-CIDR,103.176.90.131/32,no-resolve
 IP-CIDR,103.253.37.122/32,no-resolve
 IP-CIDR,107.148.225.116/32,no-resolve
