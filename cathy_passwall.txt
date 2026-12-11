@@ -49,6 +49,7 @@ domain:migu.yang-1989.xyz
 domain:nba.3691065.site
 domain:netanyahu.indianservers.st
 domain:ntdofifreepc-tgc.cdn.hinet.net
+domain:odd-silence-2845.fdffd8575.workers.dev
 domain:ofissaifreepc.akamaized.net
 domain:p16-common-sign.tiktokcdn-us.com
 domain:p16-common-sign.tiktokcdn.com
