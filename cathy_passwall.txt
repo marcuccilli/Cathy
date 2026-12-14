@@ -33,6 +33,7 @@ domain:fast.hidns.vip
 domain:francais-liveali.cgtn
 domain:francais-liveali.cgtn.com
 domain:hoytv-live-stream.hoy.tv
+domain:images-wixmp-7ef3383b5fd80a9f5a5cc686.wixmp.com
 domain:infinitetv.xyz
 domain:init.avif
 domain:iovliveplay.radio.cn
