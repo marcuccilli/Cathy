@@ -52,10 +52,14 @@ DOMAIN-SUFFIX,netanyahu.indianservers.st
 DOMAIN-SUFFIX,ntdofifreepc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,odd-silence-2845.fdffd8575.workers.dev
 DOMAIN-SUFFIX,ofissaifreepc.akamaized.net
+DOMAIN-SUFFIX,p16-common-sign.indianservers.st
 DOMAIN-SUFFIX,p16-common-sign.tiktokcdn-us.com
 DOMAIN-SUFFIX,p16-common-sign.tiktokcdn.com
+DOMAIN-SUFFIX,p19-common-sign.indianservers.st
 DOMAIN-SUFFIX,p19-common-sign.tiktokcdn-us.com
 DOMAIN-SUFFIX,p19-common-sign.tiktokcdn.com
+DOMAIN-SUFFIX,p19-oec-eu-common-no.indianservers.st
+DOMAIN-SUFFIX,p19-oec-general-useast5.indianservers.st
 DOMAIN-SUFFIX,php.jdshipin.com
 DOMAIN-SUFFIX,play-sh-qudao.quklive
 DOMAIN-SUFFIX,play-sh-qudao.quklive.com
@@ -107,6 +111,7 @@ IP-CIDR,185.6.14.51/32,no-resolve
 IP-CIDR,185.6.14.67/32,no-resolve
 IP-CIDR,192.142.57.233/32,no-resolve
 IP-CIDR,192.3.110.167/32,no-resolve
+IP-CIDR,194.35.227.35/32,no-resolve
 IP-CIDR,194.59.155.171/32,no-resolve
 IP-CIDR,194.59.155.179/32,no-resolve
 IP-CIDR,194.59.155.187/32,no-resolve
