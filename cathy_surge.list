@@ -129,6 +129,7 @@ IP-CIDR,194.59.59.89/32,no-resolve
 IP-CIDR,194.59.59.90/32,no-resolve
 IP-CIDR,194.59.59.91/32,no-resolve
 IP-CIDR,199.245.176.43/32,no-resolve
+IP-CIDR,206.123.140.243/32,no-resolve
 IP-CIDR,206.212.242.58/32,no-resolve
 IP-CIDR,206.212.244.101/32,no-resolve
 IP-CIDR,206.212.244.23/32,no-resolve
