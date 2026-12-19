@@ -48,6 +48,7 @@ payload:
   - DOMAIN-SUFFIX,ls.qingting.fm
   - DOMAIN-SUFFIX,m001.3691065.site
   - DOMAIN-SUFFIX,migu.yang-1989.xyz
+  - DOMAIN-SUFFIX,nasterd.bladiicss.site
   - DOMAIN-SUFFIX,nba.3691065.site
   - DOMAIN-SUFFIX,netanyahu.indianservers.st
   - DOMAIN-SUFFIX,ntdofifreepc-tgc.cdn.hinet.net
@@ -218,6 +219,7 @@ payload:
   - IP-CIDR,92.119.88.156/32,no-resolve
   - IP-CIDR,92.119.88.203/32,no-resolve
   - IP-CIDR,92.119.88.251/32,no-resolve
+  - IP-CIDR,92.119.88.83/32,no-resolve
   - IP-CIDR,92.119.88.91/32,no-resolve
   - IP-CIDR,92.119.88.99/32,no-resolve
   - IP-CIDR,92.119.89.139/32,no-resolve
