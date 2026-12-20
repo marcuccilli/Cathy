@@ -54,6 +54,7 @@ domain:ntdofifreepc-tgc.cdn.hinet.net
 domain:odd-silence-2845.fdffd8575.workers.dev
 domain:ofissaifreepc.akamaized.net
 domain:p16-common-sign.indianservers.st
+domain:p16-common-sign.tiktokcdn-eu.st
 domain:p16-common-sign.tiktokcdn-us.com
 domain:p16-common-sign.tiktokcdn.com
 domain:p19-common-sign.indianservers.st
