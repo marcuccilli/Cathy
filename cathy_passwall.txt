@@ -79,9 +79,11 @@ domain:ro00t.cbilant.com
 domain:rthktv31-live.akamaized.net
 domain:rthktv32-live.akamaized.net
 domain:rthktv33-live.akamaized.net
+domain:sea-world-hotel-751479950.imgix.net
 domain:sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw
 domain:shiva.indianservers.st
 domain:smt.1678520.xyz
+domain:streamer.st
 domain:taifood-blog.asia
 domain:tencent-stream.kksmg.com
 domain:testpush.jumpdd.cn
