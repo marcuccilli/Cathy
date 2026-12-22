@@ -2,6 +2,7 @@ payload:
   - DOMAIN-SUFFIX,10.fast.hidns.vip
   - DOMAIN-SUFFIX,168.sryze.cc
   - DOMAIN-SUFFIX,2.fast.hidns.vip
+  - DOMAIN-SUFFIX,56yrtrtgrttgrrtgg.gumlet.io
   - DOMAIN-SUFFIX,6546d9f199b65fa5313caa128778ec32.r2.cloudflarestorage.com
   - DOMAIN-SUFFIX,8.fast.hidns.vip
   - DOMAIN-SUFFIX,api.filegarden.com
@@ -11,6 +12,7 @@ payload:
   - DOMAIN-SUFFIX,bp-live4kkeyyc.bestv.cn
   - DOMAIN-SUFFIX,bp-livewxtytx.bestv.cn
   - DOMAIN-SUFFIX,cdi.ofiii.com
+  - DOMAIN-SUFFIX,cdn.hdm1.net
   - DOMAIN-SUFFIX,cdn.qd.je
   - DOMAIN-SUFFIX,cdn11.163189.xyz
   - DOMAIN-SUFFIX,cdn12.178.indevs.in
@@ -133,6 +135,7 @@ payload:
   - IP-CIDR,194.59.59.89/32,no-resolve
   - IP-CIDR,194.59.59.90/32,no-resolve
   - IP-CIDR,194.59.59.91/32,no-resolve
+  - IP-CIDR,195.211.191.53/32,no-resolve
   - IP-CIDR,199.245.176.43/32,no-resolve
   - IP-CIDR,206.123.140.243/32,no-resolve
   - IP-CIDR,206.212.242.58/32,no-resolve

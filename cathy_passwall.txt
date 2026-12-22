@@ -1,6 +1,7 @@
 domain:10.fast.hidns.vip
 domain:168.sryze.cc
 domain:2.fast.hidns.vip
+domain:56yrtrtgrttgrrtgg.gumlet.io
 domain:6546d9f199b65fa5313caa128778ec32.r2.cloudflarestorage.com
 domain:8.fast.hidns.vip
 domain:api.filegarden.com
@@ -10,6 +11,7 @@ domain:bharat.indianservers.st
 domain:bp-live4kkeyyc.bestv.cn
 domain:bp-livewxtytx.bestv.cn
 domain:cdi.ofiii.com
+domain:cdn.hdm1.net
 domain:cdn.qd.je
 domain:cdn11.163189.xyz
 domain:cdn12.178.indevs.in
@@ -132,6 +134,7 @@ domain:ytrecordtest.radio.cn
 194.59.59.89/32
 194.59.59.90/32
 194.59.59.91/32
+195.211.191.53/32
 199.245.176.43/32
 206.123.140.243/32
 206.212.242.58/32
