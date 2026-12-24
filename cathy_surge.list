@@ -47,6 +47,7 @@ DOMAIN-SUFFIX,lidqvlau.lunexas.top
 DOMAIN-SUFFIX,line.dndnscloud.ru
 DOMAIN-SUFFIX,live5.tdm.com.mo
 DOMAIN-SUFFIX,livenew.lyg1.com
+DOMAIN-SUFFIX,lpnba.akamaized.net
 DOMAIN-SUFFIX,ls-hw-ot.qtfm.cn
 DOMAIN-SUFFIX,ls.qingting.fm
 DOMAIN-SUFFIX,m001.3691065.site
@@ -120,6 +121,7 @@ IP-CIDR,185.6.14.67/32,no-resolve
 IP-CIDR,192.142.57.233/32,no-resolve
 IP-CIDR,192.3.110.167/32,no-resolve
 IP-CIDR,194.35.227.35/32,no-resolve
+IP-CIDR,194.35.227.67/32,no-resolve
 IP-CIDR,194.59.155.171/32,no-resolve
 IP-CIDR,194.59.155.179/32,no-resolve
 IP-CIDR,194.59.155.187/32,no-resolve
@@ -137,6 +139,7 @@ IP-CIDR,194.59.59.89/32,no-resolve
 IP-CIDR,194.59.59.90/32,no-resolve
 IP-CIDR,194.59.59.91/32,no-resolve
 IP-CIDR,195.211.191.53/32,no-resolve
+IP-CIDR,195.72.191.2/32,no-resolve
 IP-CIDR,199.245.176.43/32,no-resolve
 IP-CIDR,206.123.140.243/32,no-resolve
 IP-CIDR,206.212.242.58/32,no-resolve
@@ -187,12 +190,14 @@ IP-CIDR,50.7.216.162/32,no-resolve
 IP-CIDR,50.7.236.114/32,no-resolve
 IP-CIDR,50.7.238.2/32,no-resolve
 IP-CIDR,50.7.240.98/32,no-resolve
+IP-CIDR,51.75.74.51/32,no-resolve
 IP-CIDR,77.72.19.10/32,no-resolve
 IP-CIDR,77.72.19.122/32,no-resolve
 IP-CIDR,77.72.19.131/32,no-resolve
 IP-CIDR,77.72.19.139/32,no-resolve
 IP-CIDR,77.72.19.180/32,no-resolve
 IP-CIDR,77.72.19.187/32,no-resolve
+IP-CIDR,77.72.19.202/32,no-resolve
 IP-CIDR,77.72.19.218/32,no-resolve
 IP-CIDR,77.72.19.226/32,no-resolve
 IP-CIDR,77.72.19.242/32,no-resolve
