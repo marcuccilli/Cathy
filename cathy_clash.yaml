@@ -6,6 +6,12 @@ payload:
   - DOMAIN-SUFFIX,56yrtrtgrttgrrtgg.gumlet.io
   - DOMAIN-SUFFIX,6546d9f199b65fa5313caa128778ec32.r2.cloudflarestorage.com
   - DOMAIN-SUFFIX,8.fast.hidns.vip
+  - DOMAIN-SUFFIX,amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg01868-amg01868c4-tvbanywhere-us-4492.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv
+  - DOMAIN-SUFFIX,amg01868-tvb-amg01868c1-tvbanywhere-us-1782.playouts.now.amagi.tv
   - DOMAIN-SUFFIX,api.filegarden.com
   - DOMAIN-SUFFIX,arabic-liveali.cgtn
   - DOMAIN-SUFFIX,arabic-liveali.cgtn.com
@@ -21,6 +27,7 @@ payload:
   - DOMAIN-SUFFIX,cdn3.indevs.in
   - DOMAIN-SUFFIX,cdn5.163189.xyz
   - DOMAIN-SUFFIX,cdn6.cc.cd
+  - DOMAIN-SUFFIX,cenc.mpd
   - DOMAIN-SUFFIX,ch1.live
   - DOMAIN-SUFFIX,ch2.live
   - DOMAIN-SUFFIX,ch3.live
@@ -59,6 +66,7 @@ payload:
   - DOMAIN-SUFFIX,ntdofifreepc-tgc.cdn.hinet.net
   - DOMAIN-SUFFIX,odd-silence-2845.fdffd8575.workers.dev
   - DOMAIN-SUFFIX,ofissaifreepc.akamaized.net
+  - DOMAIN-SUFFIX,otte.cache.aiv-cdn.net
   - DOMAIN-SUFFIX,p16-common-sign.indianservers.st
   - DOMAIN-SUFFIX,p16-common-sign.tiktokcdn-eu.st
   - DOMAIN-SUFFIX,p16-common-sign.tiktokcdn-us.com
